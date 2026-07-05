@@ -1,0 +1,9 @@
+# Pin-compatible with pyproject.toml. Use `uv sync` (preferred) or
+# `pip install -r requirements.txt`.
+google-adk==1.22.*
+google-genai==1.57.*
+fastapi==0.123.*
+uvicorn==0.40.0
+httpx==0.28.*
+mcp==1.*
+pydantic>=2.7

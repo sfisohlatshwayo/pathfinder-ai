@@ -1,0 +1,26 @@
+[project]
+name = "pathfinder-ai"
+version = "0.1.0"
+description = "Pathfinder AI — a multi-agent career guidance system built on Google ADK"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "google-adk==1.22.*",
+    "google-genai==1.57.*",
+    "fastapi==0.123.*",
+    "uvicorn==0.40.0",
+    "httpx==0.28.*",
+    "mcp==1.*",
+    "pydantic>=2.7",
+]
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["agents", "skills", "security", "ui", "config.py"]
